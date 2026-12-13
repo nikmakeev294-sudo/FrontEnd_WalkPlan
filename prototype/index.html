@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uk" class="proto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Головна · WalkPlan</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">WalkPlan</a>
+      <nav aria-label="Основна навігація"><a href="index.html" aria-current="page">Головна</a><a href="catalog.html">Каталог</a><a href="route.html">Маршрут</a><a href="account.html">Мій кабінет</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <header class="page-heading">
+      <h1>Куди підемо сьогодні?</h1>
+      <p>Маршрути для прогулянок Києвом, Львовом та Одесою.</p>
+    </header>
+    <section class="panel float-block">
+      <h2>Прогулянки Подолом</h2>
+      <img class="float-left" src="/images/podil.webp" alt="Андріївський узвіз">
+      <aside class="panel float-right">
+        <h3>Що є в каталозі</h3>
+        <ul><li>Маршрути до години</li><li>Прогулянки парками</li><li>Прогулянки історичними вулицями</li></ul>
+      </aside>
+      <p>Від Андріївської церкви можна спуститися старою вулицею до Контрактової площі.</p>
+      <img class="float-clear" src="/images/mariinsky.webp" alt="Алея Маріїнського парку">
+      <p class="float-note">У столиці є також короткий маршрут через Маріїнський парк.</p>
+    </section>
+    <section class="search-panel" aria-label="Вибір прогулянки">
+      <form id="filters" action="catalog.html" method="get">
+        <label>Назва <input name="q" type="search" placeholder="Назва маршруту"></label>
+        <label>Місто <select name="city"><option value="">Усі міста</option><option value="kyiv">Київ</option><option value="lviv">Львів</option><option value="odesa">Одеса</option></select></label>
+        <label>Тривалість <select name="minutes"><option value="">Будь-яка</option><option value="45">До 45 хв</option><option value="60">До 60 хв</option><option value="90">До 90 хв</option></select></label>
+        <label>Складність <select name="level"><option value="">Будь-яка</option><option value="easy">Легкий</option><option value="moderate">Середній</option></select></label>
+        <button class="button">Знайти</button>
+        
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner">WalkPlan · Макет застосунку</div></footer>
+  <script type="module" src="/src/filters.js"></script>
+</body>
+</html>

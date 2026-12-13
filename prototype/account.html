@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk" class="proto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Кабінет · WalkPlan</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">WalkPlan</a>
+      <nav aria-label="Основна навігація"><a href="index.html">Головна</a><a href="catalog.html">Каталог</a><a href="route.html">Маршрут</a><a href="account.html" aria-current="page">Мій кабінет</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <header class="page-heading"><h1>Мій кабінет</h1></header>
+    <section class="panel">
+      <h2>Налаштування прогулянки</h2>
+      <form class="paper-form" data-prototype-account method="post">
+        <label>Електронна пошта <input type="email" name="email" required placeholder="name@example.com"></label>
+        <label>Улюблене місто <select name="city" required>
+          <option value="">Виберіть місто</option>
+          <option value="kyiv">Київ</option>
+          <option value="lviv">Львів</option>
+          <option value="odesa">Одеса</option>
+        </select></label>
+        <label>Нотатка <textarea name="note" rows="3" maxlength="300"></textarea></label>
+        <button class="button">Зберегти</button>
+        <output aria-live="polite"></output>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner">WalkPlan · Макет застосунку</div></footer>
+  <script type="module" src="/src/filters.js"></script>
+</body>
+</html>

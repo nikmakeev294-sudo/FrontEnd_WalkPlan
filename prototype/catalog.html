@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="uk" class="proto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Каталог · WalkPlan</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">WalkPlan</a>
+      <nav aria-label="Основна навігація"><a href="index.html">Головна</a><a href="catalog.html" aria-current="page">Каталог</a><a href="route.html">Маршрут</a><a href="account.html">Мій кабінет</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <h1>Каталог маршрутів</h1>
+    <section class="search-panel" aria-label="Фільтри каталогу">
+      <form id="filters" action="catalog.html" method="get" data-prototype-filters>
+        <label>Назва <input name="q" type="search" placeholder="Назва маршруту"></label>
+        <label>Місто <select name="city"><option value="">Усі міста</option><option value="kyiv">Київ</option><option value="lviv">Львів</option><option value="odesa">Одеса</option></select></label>
+        <label>Тривалість <select name="minutes"><option value="">Будь-яка</option><option value="45">До 45 хв</option><option value="60">До 60 хв</option><option value="90">До 90 хв</option></select></label>
+        <label>Складність <select name="level"><option value="">Будь-яка</option><option value="easy">Легкий</option><option value="moderate">Середній</option></select></label>
+        <button class="button">Знайти</button>
+        <button class="button secondary" type="reset">Скинути</button>
+      </form>
+    </section>
+    <p id="results" class="results" role="status">Знайдено маршрутів: 6</p>
+    <div class="route-grid">
+      <article class="card" data-route data-title="Подільські дворики" data-city="kyiv" data-level="moderate" data-minutes="50">
+        <img src="/images/podil.webp" alt="Андріївський узвіз у Києві">
+        <div class="card-body">
+          <p class="meta">Київ · 50 хв · Середній</p>
+          <h3><a href="route.html">Подільські дворики</a></h3>
+          <p>Спуск від Андріївської церкви до Контрактової площі, з короткою зупинкою біля будинку Річарда.</p>
+        </div>
+      </article>
+      <article class="card" data-route data-title="Маріїнський парк" data-city="kyiv" data-level="easy" data-minutes="35">
+        <img src="/images/mariinsky.webp" alt="Алея Маріїнського парку">
+        <div class="card-body">
+          <p class="meta">Київ · 35 хв · Легкий</p>
+          <h3>Маріїнський парк</h3>
+          <p>Некваплива прогулянка від палацу до оглядового майданчика й паркових алей.</p>
+        </div>
+      </article>
+      <article class="card" data-route data-title="Навколо Ринку" data-city="lviv" data-level="easy" data-minutes="40">
+        <img src="/images/rynok.webp" alt="Кам’яниці на площі Ринок у Львові">
+        <div class="card-body">
+          <p class="meta">Львів · 40 хв · Легкий</p>
+          <h3>Навколо Ринку</h3>
+          <p>Площа Ринок, вулиця Вірменська й майдан біля Домініканського собору.</p>
+        </div>
+      </article>
+      <article class="card" data-route data-title="Алеї Стрийського парку" data-city="lviv" data-level="moderate" data-minutes="65">
+        <img src="/images/stryiskyi.webp" alt="Стрийський парк у Львові">
+        <div class="card-body">
+          <p class="meta">Львів · 65 хв · Середній</p>
+          <h3>Алеї Стрийського парку</h3>
+          <p>Прогулянка від нижнього ставка до верхньої частини парку, де алеї стають просторішими.</p>
+        </div>
+      </article>
+      <article class="card" data-route data-title="Приморський бульвар" data-city="odesa" data-level="easy" data-minutes="55">
+        <img src="/images/boulevard.webp" alt="Приморський бульвар в Одесі">
+        <div class="card-body">
+          <p class="meta">Одеса · 55 хв · Легкий</p>
+          <h3>Приморський бульвар</h3>
+          <p>Від Думської площі до Воронцовської колонади вздовж бульвару.</p>
+        </div>
+      </article>
+      <article class="card" data-route data-title="Через парк до моря" data-city="odesa" data-level="moderate" data-minutes="75">
+        <img src="/images/shevchenko.webp" alt="Парк Шевченка в Одесі">
+        <div class="card-body">
+          <p class="meta">Одеса · 75 хв · Середній</p>
+          <h3>Через парк до моря</h3>
+          <p>Алеями парку Шевченка до спуску в бік Ланжерона.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner">WalkPlan · Макет застосунку</div></footer>
+  <script type="module" src="/src/filters.js"></script>
+</body>
+</html>

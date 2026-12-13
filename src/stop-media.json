@@ -1,0 +1,236 @@
+{
+  "podil": {
+    "city": "kyiv",
+    "stops": [
+      {
+        "name": "Андріївська церква",
+        "point": "Андріївський узвіз, 23, Київ",
+        "alt": "Андріївська церква",
+        "source": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D1%80%D1%96%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B0",
+        "photo": "/images/stops/podil-1.webp"
+      },
+      {
+        "name": "Замок Річарда",
+        "point": "Андріївський узвіз, 15, Київ",
+        "alt": "Фасад Замку Річарда",
+        "source": "https://guide.kyivcity.gov.ua/places/zamok-richarda-levove-sertse",
+        "photo": "/images/stops/podil-2.webp"
+      },
+      {
+        "name": "Контрактова площа",
+        "point": "Контрактова площа, Київ",
+        "alt": "Контрактова площа",
+        "source": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D0%B2%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0",
+        "photo": "/images/stops/podil-3.webp"
+      }
+    ]
+  },
+  "mariinsky": {
+    "city": "kyiv",
+    "stops": [
+      {
+        "name": "Маріїнський палац",
+        "point": "Маріїнський палац, Київ",
+        "alt": "Фасад Маріїнського палацу",
+        "source": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86",
+        "photo": "/images/stops/mariinsky-1.webp"
+      },
+      {
+        "name": "Оглядовий майданчик",
+        "point": "Оглядовий майданчик, вулиця Михайла Грушевського, 5А, Київ",
+        "alt": "Вид на лівобережжя Дніпра з Маріїнського парку",
+        "source": "https://guide.kyivcity.gov.ua/places/ohlyadovyy-maydanchyk-na-ploshchi-konstytutsiyi",
+        "photo": "/images/stops/mariinsky-2.webp"
+      },
+      {
+        "name": "Фонтан Термена",
+        "point": "Фонтан Термена, вулиця Михайла Грушевського, 30, Київ",
+        "alt": "Чавунний фонтан у Маріїнському парку",
+        "source": "https://guide.kyivcity.gov.ua/places/mariyinskyy-park",
+        "photo": "/images/stops/mariinsky-3.webp"
+      }
+    ]
+  },
+  "rynok": {
+    "city": "lviv",
+    "stops": [
+      {
+        "name": "Площа Ринок",
+        "point": "Площа Ринок, 1, Львів",
+        "alt": "Кам’яниці на площі Ринок",
+        "source": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0_%D0%A0%D0%B8%D0%BD%D0%BE%D0%BA_%28%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%29",
+        "photo": "/images/rynok.webp"
+      },
+      {
+        "name": "Вірменська вулиця",
+        "point": "Вулиця Вірменська, 7, Львів",
+        "alt": "Аркади у дворику Вірменського собору",
+        "source": "https://uk.wikipedia.org/wiki/%D0%92%D1%96%D1%80%D0%BC%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%28%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%29",
+        "photo": "/images/stops/rynok-2.webp"
+      },
+      {
+        "name": "Домініканський собор",
+        "point": "Домініканський собор, Музейна площа, 1, Львів",
+        "alt": "Домініканський собор",
+        "source": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC%D1%96%D0%BD%D1%96%D0%BA%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%28%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%29",
+        "photo": "/images/stops/rynok-3.webp"
+      }
+    ]
+  },
+  "stryiskyi": {
+    "city": "lviv",
+    "stops": [
+      {
+        "name": "Нижній вхід",
+        "point": "49.824484,24.031252",
+        "alt": "Вхідна арка Стрийського парку",
+        "source": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B8%D0%B9%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA",
+        "photo": "/images/stops/stryiskyi-1.webp"
+      },
+      {
+        "name": "Ставок",
+        "point": "Лебединий ставок, Стрийський парк, вулиця Паркова, Львів",
+        "alt": "Ставок у Стрийському парку",
+        "source": "https://lia.lvivcenter.org/uk/objects/park-stryiskyi/",
+        "photo": "/images/stops/stryiskyi-2.webp"
+      },
+      {
+        "name": "Водонапірна вежа",
+        "point": "49.820476,24.027006",
+        "alt": "Водонапірна вежа на верхній терасі",
+        "source": "https://lviv.travel/ua/places/parks/striiskii-park-27",
+        "photo": "/images/stops/stryiskyi-3.webp"
+      }
+    ]
+  },
+  "boulevard": {
+    "city": "odesa",
+    "stops": [
+      {
+        "name": "Думська площа",
+        "point": "Думська площа, 1, Одеса",
+        "alt": "Міська рада на Думській площі",
+        "source": "https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%9E%D0%B4%D0%B5%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BC%D1%96%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D1%80%D0%B0%D0%B4%D0%B8",
+        "photo": "/images/stops/boulevard-1.webp"
+      },
+      {
+        "name": "Верх Потьомкінських сходів",
+        "point": "Пам’ятник Дюку де Рішельє, Одеса",
+        "alt": "Потьомкінські сходи",
+        "source": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D0%BE%D0%B4%D0%B8",
+        "photo": "/images/stops/boulevard-2.webp"
+      },
+      {
+        "name": "Воронцовська колонада",
+        "point": "Воронцовська колонада, Одеса",
+        "alt": "Воронцовська колонада",
+        "source": "https://ua.igotoworld.com/ua/poi_object/62292_vorontsov-palace-colonnade.htm",
+        "photo": "/images/stops/boulevard-3.webp"
+      }
+    ]
+  },
+  "shevchenko": {
+    "city": "odesa",
+    "stops": [
+      {
+        "name": "Вхід із Маразліївської",
+        "point": "Пам’ятник Тарасу Шевченку, парк Шевченка, Одеса",
+        "alt": "Вулиця Маразліївська біля входу до парку Шевченка",
+        "source": "https://odesa365.omr.gov.ua/locations/pamiatnyk-tarasu-shevchenku",
+        "photo": "/images/stops/shevchenko-1.webp"
+      },
+      {
+        "name": "Олександрівська колона",
+        "point": "46.47855,30.75367",
+        "alt": "Олександрівська колона",
+        "source": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BB%D0%BE%D0%BD%D0%B0_%28%D0%9E%D0%B4%D0%B5%D1%81%D0%B0%29",
+        "photo": "/images/stops/shevchenko-2.webp"
+      },
+      {
+        "name": "Ланжеронівська арка",
+        "point": "46.47752,30.76210",
+        "alt": "Ланжеронівська арка",
+        "source": "https://allmonument.com.ua/pamiatka/lanzheronivska-arka/",
+        "photo": "/images/stops/shevchenko-3.webp"
+      }
+    ]
+  },
+  "volodymyrska": {
+    "city": "kyiv",
+    "stops": [
+      {
+        "name": "Поштова площа",
+        "point": "50.45930,30.52550",
+        "alt": "Стара поштова станція на Поштовій площі",
+        "source": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0",
+        "photo": "/images/stops/volodymyrska-1.webp"
+      },
+      {
+        "name": "Пам’ятник князю Володимиру",
+        "point": "50.456115,30.527033",
+        "alt": "Пам’ятник князю Володимиру",
+        "source": "https://discover.ua/locations/pamyatnik-knyazyu-vladimiru",
+        "photo": "/images/stops/volodymyrska-2.webp"
+      },
+      {
+        "name": "Скляний міст",
+        "point": "50.4553759,30.5270347",
+        "alt": "Пішохідно-велосипедний міст над Володимирським узвозом",
+        "source": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%88%D0%BE%D1%85%D1%96%D0%B4%D0%BD%D0%BE-%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%83%D0%B7%D0%B2%D1%96%D0%B7",
+        "photo": "/images/stops/volodymyrska-3.webp"
+      }
+    ]
+  },
+  "lychakiv": {
+    "city": "lviv",
+    "stops": [
+      {
+        "name": "Порохова вежа",
+        "point": "49.84286,24.03567",
+        "alt": "Порохова вежа у Львові",
+        "source": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D0%BE%D1%85%D0%BE%D0%B2%D0%B0_%D0%B2%D0%B5%D0%B6%D0%B0",
+        "photo": "/images/stops/lychakiv-1.webp"
+      },
+      {
+        "name": "Брама Личаківського цвинтаря",
+        "point": "49.83360,24.05267",
+        "alt": "Головна брама Личаківського цвинтаря",
+        "source": "https://lviv.travel/ua/places/museums/muzei-lichakivskii-tsvintar",
+        "photo": "/images/stops/lychakiv-2.webp"
+      },
+      {
+        "name": "Шевченківський гай",
+        "point": "49.84294,24.06305",
+        "alt": "Дерев’яна церква святого Миколая в Шевченківському гаю",
+        "source": "https://lvivskansen.org/golovna/yak-dobratis/",
+        "photo": "/images/stops/lychakiv-3.webp"
+      }
+    ]
+  },
+  "health-trail": {
+    "city": "odesa",
+    "stops": [
+      {
+        "name": "Ланжерон",
+        "point": "46.47702,30.76358",
+        "alt": "Набережна й пляж Ланжерон в Одесі",
+        "source": "https://odesa365.omr.gov.ua/locations/pliazh-lanzheron",
+        "photo": "/images/stops/health-trail-1.webp"
+      },
+      {
+        "name": "Відрада",
+        "point": "46.46791,30.76267",
+        "alt": "Пляж Відрада в Одесі",
+        "source": "https://odesa365.omr.gov.ua/locations/pliazh-vidrada",
+        "photo": "/images/stops/health-trail-2.webp"
+      },
+      {
+        "name": "Аркадія",
+        "point": "46.43098,30.76574",
+        "alt": "Узбережжя в Аркадії",
+        "source": "https://odesa365.omr.gov.ua/locations/pliazh-arkadiia",
+        "photo": "/images/stops/health-trail-3.webp"
+      }
+    ]
+  }
+}

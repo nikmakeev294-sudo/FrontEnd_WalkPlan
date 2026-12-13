@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uk" class="proto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Подільські дворики · WalkPlan</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">WalkPlan</a>
+      <nav aria-label="Основна навігація"><a href="index.html">Головна</a><a href="catalog.html">Каталог</a><a href="route.html" aria-current="page">Маршрут</a><a href="account.html">Мій кабінет</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <article class="detail">
+      <header class="page-heading"><h1>Подільські дворики</h1><p>Від Андріївської церкви до Контрактової площі.</p></header>
+      <section class="panel">
+        <h2>Про маршрут</h2>
+        <table>
+          <caption>Характеристики маршруту</caption>
+          <thead><tr><th scope="col">Показник</th><th scope="col">Значення</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Місто</th><td>Київ</td></tr>
+            <tr><th scope="row">Відстань</th><td>2,1 км</td></tr>
+            <tr><th scope="row">Тривалість</th><td>50 хв</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="panel">
+        <h2>Зупинки</h2>
+        <figure class="stop-map">
+          <img src="/images/stops.png" alt="Схема трьох зупинок" usemap="#stops-map" data-prototype-map width="640" height="160">
+          <map name="stops-map">
+            <area shape="circle" coords="110,97,28" href="#stop-1" alt="Андріївська церква">
+            <area shape="circle" coords="320,63,28" href="#stop-2" alt="Замок Річарда">
+            <area shape="circle" coords="530,97,28" href="#stop-3" alt="Контрактова площа">
+          </map>
+          <figcaption>Натисніть на номер, щоб перейти до опису зупинки.</figcaption>
+        </figure>
+        <ol class="stops">
+          <li id="stop-1">Андріївська церква</li>
+          <li id="stop-2">Замок Річарда</li>
+          <li id="stop-3">Контрактова площа</li>
+        </ol>
+      </section>
+      <section class="panel"><h2>Поділ у кадрі</h2><video controls preload="none" poster="/images/podil.webp" src="/images/podil.mp4" aria-label="Відеоряд з фотографії Андріївського узвозу"></video></section>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner">WalkPlan · Макет застосунку</div></footer>
+  <script type="module" src="/src/filters.js"></script>
+</body>
+</html>
